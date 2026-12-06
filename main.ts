@@ -8,6 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // close); one tight line; and an angle the saturated "$250,000 plus agents
 // buy" template does not take — AI hosting, not mining, pays the miners,
 // while the network they are leaving still grows.
+// Length discipline: every word earns its place so the single line stays as short as possible for the shorter-wins tie-break.
 const entry =
   "Q3 2027 10-Qs: AI hosting pays US-listed Bitcoin miners over 60% of aggregate revenue, yet hashrate tops 1,500 EH/s and BTC closes 2027 above $250,000.";
 
